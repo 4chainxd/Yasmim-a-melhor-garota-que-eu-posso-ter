@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Amada</title>
+    <style>
+        /* Importando uma fonte que lembra o estilo antigo/místico do jogo */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Forum&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle, #2a2d32 0%, #111315 100%);
+            color: #e0d8c3; /* Tom de pergaminho antigo */
+            font-family: 'Forum', serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Efeito de névoa/luz mística ao fundo */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://images.unsplash.com/photo-1518156677180-95a2893f3e9f?q=80&w=1920') no-repeat center center/cover;
+            opacity: 0.15; /* Deixa a imagem bem sutil */
+            filter: grayscale(100%) sepia(20%);
+            z-index: 1;
+        }
+
+        git add index.html
+git commit -m "Adicionando tema de Shadow of the Colossus"
+git push origin main
